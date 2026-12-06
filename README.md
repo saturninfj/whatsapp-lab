@@ -10,7 +10,13 @@ Bayangin lo punya catatan kecil berisi menu dan harga. Latihan ini membaca catat
 
 Siapkan Python 3.10 atau lebih baru. Perintah satu baris dari halaman modul akan mengambil versi GitHub yang sudah diperiksa dan membuka latihan ini. Perintah macOS/Linux memakai `python3` dari Bash atau Zsh. Windows bisa memakai `py -3` pada PowerShell atau mengunduh ZIP lalu membuka `mulai.py` lewat Python.
 
-Ambil perintah satu baris pada [halaman GitHub paket ini](https://github.com/saturninfj/whatsapp-lab) atau modul INFJ Labs. Tutorial ini memakai folder `whatsapp-lab` di folder pengguna lo.
+Salin satu baris ini ke Terminal macOS/Linux. Perintah mengambil versi tetap yang sudah diperiksa, lalu langsung membuka latihan:
+
+```sh
+python3 -c 'import urllib.request; exec(compile(urllib.request.urlopen("https://raw.githubusercontent.com/saturninfj/whatsapp-lab/3de1b3ef216fb4d3a48714a50a3d2968a1745fc3/bootstrap.py", timeout=30).read(), "bootstrap.py", "exec"))' --repo saturninfj/whatsapp-lab --revision 3de1b3ef216fb4d3a48714a50a3d2968a1745fc3
+```
+
+Tutorial ini memakai folder `whatsapp-lab` di folder pengguna lo. Ini memasang latihan di laptop; sambungan WhatsApp dan model AI belum dipasang. Kalau folder tujuan sudah berisi file lain, installer berhenti supaya file lo tidak tertimpa.
 
 Kalau lo sudah mengunduh ZIP, buka foldernya di Terminal, lalu:
 
