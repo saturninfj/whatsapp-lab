@@ -1,0 +1,12 @@
+{
+  "nama": "Kantin Rafi (fiktif)",
+  "zona_waktu": "Asia/Jakarta",
+  "jam_buka": {"buka": "10:00", "tutup": "20:00", "libur": []},
+  "antar": {"radius_km": 3, "ongkir": 5000, "di_luar_radius": "tanya admin"},
+  "bayar": ["QRIS", "transfer bank (rekening dikirim admin)", "tunai saat ambil"],
+  "promo_aktif": [
+    {"kode": "ESTEH20", "isi": "Gratis 1 Es Teh Manis untuk setiap 20 porsi makanan dalam satu pesanan",
+     "nilai_per_unit": 5000, "berlaku_sampai": "2026-12-31"}
+  ],
+  "borongan": {"minimal_porsi": 20, "pesan_paling_lambat": "H-1 jam 17.00", "dp_persen": 50, "maks_porsi_tanpa_admin": 50}
+}

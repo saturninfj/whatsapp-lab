@@ -1,3 +1,11 @@
+# whatsapp-lab
+
+**Baru (7 Des 2026): [Admin AI WhatsApp](admin-ai/README.md)** — LLM jadi otak admin (contoh Kantin Rafi fiktif): second brain dari chat admin, stok hidup `#stok`, 4 alat, pengaman STOP/ADMIN/harga dijaga kode, 20 kasus uji, adapter WAHA.
+
+Di bawah ini latihan lama berbasis aturan (tanpa LLM), tetap disimpan.
+
+---
+
 # Latihan sebelum WhatsApp dibantu AI
 
 Materi INFJ Labs · disusun dengan bantuan AI.

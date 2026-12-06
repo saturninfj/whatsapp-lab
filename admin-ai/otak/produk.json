@@ -1,0 +1,32 @@
+{
+  "toko": "Kantin Rafi (fiktif)",
+  "mata_uang": "IDR",
+  "produk": [
+    {"id": "AG01", "nama": "Ayam Goreng + Nasi", "harga": 18000,
+     "sinonim": ["ayam goreng", "ayam krispi", "paket ayam", "ayam gorengnya", "ayam crispy"],
+     "porsi": "1 potong paha/dada + nasi + lalapan", "pedas": "sambal terpisah",
+     "alergen": [], "tersedia_jam": "10:00-20:00", "stok_sumber": "stok-hari-ini"},
+    {"id": "AB01", "nama": "Ayam Bakar + Nasi", "harga": 20000,
+     "sinonim": ["ayam bakar", "bakar"],
+     "porsi": "1 potong ayam bakar kecap + nasi + lalapan", "pedas": "sambal terpisah",
+     "alergen": ["kedelai (kecap)"], "tersedia_jam": "10:00-20:00", "stok_sumber": "stok-hari-ini"},
+    {"id": "NG01", "nama": "Nasi Goreng Kampung", "harga": 16000,
+     "sinonim": ["nasgor", "nasi goreng"],
+     "porsi": "1 piring + telur ceplok + kerupuk", "pedas": "bisa pilih: tidak/sedang/pedas",
+     "alergen": ["telur", "udang (terasi)"], "tersedia_jam": "10:00-20:00", "stok_sumber": "stok-hari-ini"},
+    {"id": "MA01", "nama": "Mie Ayam", "harga": 15000,
+     "sinonim": ["mie ayam", "mi ayam", "mieayam"],
+     "porsi": "1 mangkok + pangsit goreng", "pedas": "sambal terpisah",
+     "alergen": ["gandum", "telur"], "tersedia_jam": "10:00-20:00", "stok_sumber": "stok-hari-ini"},
+    {"id": "SP01", "nama": "Sate Ayam (10 tusuk) + Lontong", "harga": 22000,
+     "sinonim": ["sate", "sate ayam"],
+     "porsi": "10 tusuk + lontong", "pedas": "sambal kacang terpisah",
+     "alergen": ["kacang tanah", "kedelai"], "tersedia_jam": "16:00-20:00", "stok_sumber": "stok-hari-ini"},
+    {"id": "ET01", "nama": "Es Teh Manis", "harga": 5000,
+     "sinonim": ["es teh", "teh manis", "esteh"],
+     "porsi": "1 gelas", "pedas": "-", "alergen": [], "tersedia_jam": "10:00-20:00", "stok_sumber": "selalu_ada"},
+    {"id": "EJ01", "nama": "Es Jeruk", "harga": 7000,
+     "sinonim": ["es jeruk", "jeruk"],
+     "porsi": "1 gelas", "pedas": "-", "alergen": [], "tersedia_jam": "10:00-20:00", "stok_sumber": "selalu_ada"}
+  ]
+}

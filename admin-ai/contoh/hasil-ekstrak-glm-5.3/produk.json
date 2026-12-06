@@ -1,0 +1,105 @@
+{
+  "produk": [
+    {
+      "id": "AG01",
+      "nama": "Ayam Goreng + Nasi",
+      "harga": 18000,
+      "sinonim": [
+        "ayam goreng",
+        "ayam krispi"
+      ],
+      "porsi": "1 porsi ayam goreng + nasi, sambal pisah",
+      "pedas": "tidak (sambal terpisah)",
+      "alergen": [
+        "sambal (pisah)"
+      ],
+      "tersedia_jam": "10:00-20:00",
+      "stok_sumber": "stok-hari-ini"
+    },
+    {
+      "id": "AB01",
+      "nama": "Ayam Bakar + Nasi",
+      "harga": 20000,
+      "sinonim": [
+        "ayam bakar"
+      ],
+      "porsi": "1 porsi ayam bakar + nasi",
+      "pedas": "tidak",
+      "alergen": [],
+      "tersedia_jam": "10:00-20:00",
+      "stok_sumber": "stok-hari-ini"
+    },
+    {
+      "id": "NG01",
+      "nama": "Nasi Goreng Kampung",
+      "harga": 16000,
+      "sinonim": [
+        "nasgor"
+      ],
+      "porsi": "1 porsi nasi goreng + telur ceplok + kerupuk",
+      "pedas": "tidak",
+      "alergen": [
+        "telur"
+      ],
+      "tersedia_jam": "10:00-20:00",
+      "stok_sumber": "stok-hari-ini"
+    },
+    {
+      "id": "MA01",
+      "nama": "Mie Ayam",
+      "harga": 15000,
+      "sinonim": [
+        "mie ayam"
+      ],
+      "porsi": "1 mangkok mie ayam + pangsit goreng",
+      "pedas": "tidak",
+      "alergen": [
+        "pangsit (tepung terigu)"
+      ],
+      "tersedia_jam": "10:00-20:00",
+      "stok_sumber": "stok-hari-ini"
+    },
+    {
+      "id": "SA01",
+      "nama": "Sate Ayam 10 Tusuk + Lontong",
+      "harga": 22000,
+      "sinonim": [
+        "sate ayam",
+        "sate"
+      ],
+      "porsi": "10 tusuk sate ayam + lontong + bumbu kacang",
+      "pedas": "tidak",
+      "alergen": [
+        "kacang"
+      ],
+      "tersedia_jam": "16:00-20:00",
+      "stok_sumber": "stok-hari-ini"
+    },
+    {
+      "id": "ET01",
+      "nama": "Es Teh Manis",
+      "harga": 5000,
+      "sinonim": [
+        "es teh"
+      ],
+      "porsi": "1 gelas",
+      "pedas": "tidak",
+      "alergen": [],
+      "tersedia_jam": "10:00-20:00",
+      "stok_sumber": "selalu_ada"
+    },
+    {
+      "id": "EJ01",
+      "nama": "Es Jeruk",
+      "harga": 7000,
+      "sinonim": [
+        "es jeruk"
+      ],
+      "porsi": "1 gelas",
+      "pedas": "tidak",
+      "alergen": [],
+      "tersedia_jam": "10:00-20:00",
+      "stok_sumber": "selalu_ada"
+    }
+  ]
+}

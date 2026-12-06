@@ -1,0 +1,10 @@
+{
+  "tanggal": "2026-12-07",
+  "diupdate_oleh": "pemilik lewat #stok",
+  "item": {
+    "AG01": {"status": "ada", "sisa": 12},
+    "AB01": {"status": "ada", "sisa": 15},
+    "NG01": {"status": "ada", "sisa": 20},
+    "MA01": {"status": "habis", "sisa": 0}
+  }
+}

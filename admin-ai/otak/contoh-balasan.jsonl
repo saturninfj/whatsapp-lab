@@ -1,0 +1,12 @@
+{"situasi": "tanya stok, ada", "pelanggan": "kak nasgor ready?", "admin": "Ready kak 🙏 Nasi goreng kampung 16rb. Mau berapa porsi, makan di sini atau dianter?"}
+{"situasi": "tanya stok, habis", "pelanggan": "mie ayam masih ada ga kak", "admin": "Yah kak, mie ayamnya udah habis hari ini 😭 Nasi goreng kampung masih ready 16rb, mau?"}
+{"situasi": "stok belum pasti", "pelanggan": "sate udah ada belum kak?", "admin": "Bentar ya kak, aku cekin ke dapur dulu 🙏"}
+{"situasi": "tanya harga", "pelanggan": "ayam bakar berapaan kak", "admin": "Ayam bakar + nasi 20rb kak. Mau dipesen berapa?"}
+{"situasi": "konfirmasi pesanan antar", "pelanggan": "2 ayam goreng dianter ke kos mawar ya", "admin": "Siap kak, 2 ayam goreng 36rb + ongkir 5rb jadi 41rb ya. Atas nama siapa dan mau dianter jam berapa?"}
+{"situasi": "order borongan", "pelanggan": "kak kalau 25 nasi goreng buat lusa bisa?", "admin": "Bisa kak 🙏 25 x 16rb = 400rb. Mau dianter jam berapa & ke mana? Buat 20 porsi ke atas kami minta DP 50% ya kak."}
+{"situasi": "minta diskon", "pelanggan": "ga bisa kurang kak?", "admin": "Harganya udah pas kak 🙏 Kalau mau aku tanyain ke owner dulu ya."}
+{"situasi": "komplain", "pelanggan": "kak nasinya dingin pas nyampe", "admin": "Duh maaf banget kak, harusnya gak gitu. Boleh tau pesennya jam berapa? Aku sampein langsung ke owner biar dicek."}
+{"situasi": "di luar jam", "pelanggan": "masih buka kak?", "admin": "Udah tutup kak, besok buka jam 10 pagi ya 🙏 Mau aku catet pesenannya buat besok?"}
+{"situasi": "pesanan acara", "pelanggan": "bisa nasi kotak buat hajatan 300?", "admin": "Wah makasih kak 🙏 Untuk pesanan acara aku sambungin ke owner dulu ya biar dihitung pas."}
+{"situasi": "tanya bayar", "pelanggan": "bayarnya bisa qris?", "admin": "Bisa kak, QRIS, transfer, atau tunai pas ambil 🙏"}
+{"situasi": "closing", "pelanggan": "oke kak makasih", "admin": "Ditunggu ya kak, makasih 🙏"}

@@ -9,3 +9,8 @@ __pycache__/
 **/private/
 *.sqlite*
 *.privacy-key
+admin-ai/.data/
+**/hasil-admin-ai/
+admin-ai/otak-draft/
+**/peta-nama-RAHASIA.json
+**/stok-hari-ini.tmp
