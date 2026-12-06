@@ -14,7 +14,11 @@ ROOT = Path(__file__).resolve().parent
 
 class StarterTests(unittest.TestCase):
     def setUp(self):
-        self.business = mulai.catalog_load(ROOT / 'bisnis.json')
+        # Fixture tetap supaya tes tidak bergantung pada harga/tanggal yang diedit peserta.
+        self.business = {'business': 'Dapur Rani (fiktif)', 'package': 'Hemat',
+                         'price_per_portion': 30000, 'minimum_portions': 10,
+                         'contents': 'nasi, ayam, sayur, air mineral',
+                         'valid_from': '2026-12-01', 'valid_until': '2026-12-31'}
 
     def exercise(self, **kwargs):
         return mulai.Exercise(self.business, today=date(2026, 12, 6), **kwargs)
