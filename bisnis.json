@@ -1,0 +1,9 @@
+{
+  "business": "Dapur Rani (fiktif)",
+  "package": "Hemat",
+  "price_per_portion": 30000,
+  "minimum_portions": 10,
+  "contents": "nasi, ayam, sayur, air mineral",
+  "valid_from": "2026-12-01",
+  "valid_until": "2026-12-31"
+}

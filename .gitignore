@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.latihan/
+.lab-install.json
+.venv/
+.env
+.env.*
+**/hasil-latihan/
+**/private/
+*.sqlite*
+*.privacy-key
